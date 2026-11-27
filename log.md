@@ -6,7 +6,7 @@ Student number:125348816
 
 ## Tools
 
-AI tool and model used: ChatGpt 
+AI tool and model used: ChatGpt, GPT 5 (part 1) for understanding. Claude, Sonnet 5.5(part 2) for coding.
 
 AI help with drafting tests in Part 1 (which tests, and what you changed), or "None":
 
@@ -34,7 +34,7 @@ R13: I initially did not consider extending the due date when renewing an item. 
 ## Step 1: Baseline
 
 Tests passing with the baseline prompt: 0 of 65
-Observations: test_library.py failed at its first line;'from librarby import LoanError, LibrarbyItem,Book,DVD, with ImportError: cannot import name 'LoanError'. No tests ran, so 0 passed.
+Observations: test_library.py failed at its first line;'from library import LoanError, LibraryItem, Book, DVD, with ImportError: cannot import name 'LoanError'. No tests ran, so 0 passed.
 
 ## Step 2: Iterations
 
@@ -48,7 +48,7 @@ Copy this block for each iteration.
 Write a single Python module called library.py. Do not modify, add or remove tests.
 
 Requirements:
-D Requirement
+ID Requirement
 R1 LoanError is an exception class that inherits from Exception.
 R2 LibraryItem(item_id, title) creates an item. Both arguments must be strings: any other
 type raises TypeError, and an empty or all-space string raises ValueError.
@@ -524,6 +524,11 @@ class TestRenewal(unittest.TestCase):
 if __name__ == "__main__":
     unittest.main()
 
+Tests passed: 65 of 65
+
+- What you will change in the next prompt, and why:
+Nothing. All 65 tests passed, so no further prompt was needed.
+
 ## Changes to my tests after Part 2
 
 List each change and the reason, or write "None".
@@ -533,6 +538,7 @@ None
 ## Continuous integration (optional)
 
 Repository link or screenshot of a passing run:
+No
 
 ## Declaration
 
